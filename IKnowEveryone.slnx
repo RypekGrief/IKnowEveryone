@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Çözüm Öğeleri/" />
+  <Project Path="IKnowEveryone/IKnowEveryone.csproj" Id="51a401a5-c5e1-46df-8854-e7a5e054f144">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
